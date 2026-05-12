@@ -1,0 +1,7 @@
+SMILES-2026-Hallucination-Detection/
+├── applicant_solution.py     # Основной исполняемый файл
+├── SOLUTION.md              # Отчёт с анализом (обязательно)
+├── requirements.txt         # Зависимости
+├── README.md               # Документация
+├── config.yaml             # Конфиг (опционально)
+└── results/                # Генерируется: results.csv, roc.png
